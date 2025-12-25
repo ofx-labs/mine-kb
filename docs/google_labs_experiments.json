@@ -1,0 +1,465 @@
+{
+  "fetchedAt": "2025-12-25T10:09:48.758Z",
+  "pageUrl": "https://labs.google/experiments",
+  "mainBundleUrl": "https://labs.google/main-4YLPWQ3A.js",
+  "total": 45,
+  "categoryCounts": {
+    "create": 14,
+    "explore": 9,
+    "develop": 9,
+    "learn": 7,
+    "play": 6
+  },
+  "items": [
+    {
+      "index": 1,
+      "title": "CC",
+      "subtitle": "CC is an experimental AI productivity agent in Gmail by Google Labs. Get a personalized email briefing every morning and email CC anytime for help.",
+      "categories": [
+        "explore"
+      ],
+      "buttonText": "Learn More",
+      "buttonLink": "https://labs.google/cc"
+    },
+    {
+      "index": 2,
+      "title": "Disco",
+      "subtitle": "Disco is a place to test AI features for the web, the first of which is GenTabs — remix open tabs into totally custom apps with Gemini 3.",
+      "categories": [
+        "explore"
+      ],
+      "buttonText": "Learn More",
+      "buttonLink": "https://labs.google/disco"
+    },
+    {
+      "index": 3,
+      "title": "Doppl",
+      "subtitle": "Doppl is an experimental app from Google Labs that lets you discover, try on, and shop personalized looks.",
+      "categories": [
+        "create"
+      ],
+      "buttonText": "Try It Now",
+      "buttonLink": "https://labs.google/doppl/"
+    },
+    {
+      "index": 4,
+      "title": "Google app for Windows",
+      "subtitle": "Quickly access Google with a keyboard shortcut to search anything on your screen, find your files, use AI Mode, and more.",
+      "categories": [
+        "explore"
+      ],
+      "buttonText": "Learn More",
+      "buttonLink": "https://labs.google.com/search/experiment/40"
+    },
+    {
+      "index": 5,
+      "title": "Pomelli",
+      "subtitle": "Pomelli is an experimental, AI powered marketing tool designed to build scalable, on-brand content to help you connect with your audience faster.",
+      "categories": [
+        "create"
+      ],
+      "buttonText": "Try It Now",
+      "buttonLink": "https://labs.google.com/pomelli/about"
+    },
+    {
+      "index": 6,
+      "title": "Mixboard",
+      "subtitle": "Mixboard is an experimental, AI-powered concepting board designed to help you explore, expand and refine your ideas.",
+      "categories": [
+        "create"
+      ],
+      "buttonText": "Try It Now",
+      "buttonLink": "https://labs.google/mixboard"
+    },
+    {
+      "index": 7,
+      "title": "Opal",
+      "subtitle": "Opal helps you build, edit and share AI mini-apps with natural language.",
+      "categories": [
+        "develop"
+      ],
+      "buttonText": "Try It Now",
+      "buttonLink": "https://opal.withgoogle.com/landing/?source=labs"
+    },
+    {
+      "index": 8,
+      "title": "Learn Your Way",
+      "subtitle": "Learn Your Way transforms content into a dynamic and engaging learning experience tailored for you.",
+      "categories": [
+        "learn"
+      ],
+      "buttonText": "Try It Now",
+      "buttonLink": "https://learnyourway.withgoogle.com/"
+    },
+    {
+      "index": 9,
+      "title": "Music AI Sandbox",
+      "subtitle": "An experimental suite of tools designed to enhance the creative process for musicians, producers, and songwriters.",
+      "categories": [
+        "create"
+      ],
+      "buttonText": "Learn More",
+      "buttonLink": "https://docs.google.com/forms/d/e/1FAIpQLSfmU9T4KF-3ks57ACPnXqz4f9CX4guYEJrDhYSft9zAZItn_w/viewform"
+    },
+    {
+      "index": 10,
+      "title": "Stax",
+      "subtitle": "The complete toolkit for AI evaluation. So you can build breakthrough AI products with confidence.",
+      "categories": [
+        "develop"
+      ],
+      "buttonText": "Try It Now",
+      "buttonLink": "https://stax.withgoogle.com/"
+    },
+    {
+      "index": 11,
+      "title": "Moving Archives",
+      "subtitle": "Explore archival photography from the Harley-Davidson Museum collection, brought to life with the help of Veo and Gemini by Google Arts & Culture.",
+      "categories": [
+        "play"
+      ],
+      "buttonText": "Try It Now",
+      "buttonLink": "https://artsandculture.google.com/experiment/YwHOYiNQj-3wmg"
+    },
+    {
+      "index": 12,
+      "title": "Portraits",
+      "subtitle": "Expert knowledge, delivered by AI Coaches. Starting with a personalized AI-powered coaching experience built alongside Radical Candor author Kim Scott and storytelling expert Matt Dicks.",
+      "categories": [
+        "learn"
+      ],
+      "buttonText": "Try It Now",
+      "buttonLink": "https://labs.google/portraits/"
+    },
+    {
+      "index": 13,
+      "title": "Flow",
+      "subtitle": "A new AI filmmaking tool that lets you seamlessly create cinematic clips, scenes and stories with consistency using Google’s most advanced AI models, including Veo 3.",
+      "categories": [
+        "create"
+      ],
+      "buttonText": "Create with Flow",
+      "buttonLink": "https://labs.google/flow/about"
+    },
+    {
+      "index": 14,
+      "title": "Project Mariner",
+      "subtitle": "Project Mariner is a research prototype exploring the future of human-agent interaction, starting with browsers.",
+      "categories": [
+        "explore"
+      ],
+      "buttonText": "Try It Now",
+      "buttonLink": "https://labs.google.com/mariner/"
+    },
+    {
+      "index": 15,
+      "title": "SynthID Detector",
+      "subtitle": "Upload an image, audio file, or video to detect if it has been created by Google AI.",
+      "categories": [
+        "develop"
+      ],
+      "buttonText": "Learn More",
+      "buttonLink": "https://deepmind.google.com/frontiers/synthid"
+    },
+    {
+      "index": 16,
+      "title": "Stitch",
+      "subtitle": "Turn simple prompts or images into intricate desktop/mobile UI designs and frontend code, then refine via AI-chat and export to Figma.",
+      "categories": [
+        "develop"
+      ],
+      "buttonText": "Try It Now",
+      "buttonLink": "https://stitch.withgoogle.com/"
+    },
+    {
+      "index": 17,
+      "title": "Jules",
+      "subtitle": "An asynchronous AI coding agent that automates tasks within GitHub workflows like bug fixes, writing tests, and adding features. ",
+      "categories": [
+        "develop"
+      ],
+      "buttonText": "Try It Now",
+      "buttonLink": "https://jules.google/"
+    },
+    {
+      "index": 18,
+      "title": "Sparkify ",
+      "subtitle": "Explore short videos created with the latest Google AI innovations including Gemini and Veo.",
+      "categories": [
+        "create"
+      ],
+      "buttonText": "Learn More",
+      "buttonLink": "http://sparkify.withgoogle.com/"
+    },
+    {
+      "index": 19,
+      "title": "AI-first Colab",
+      "subtitle": "Colab Reimagined: Now with a new, fully agentic experience to take actions in your notebook, like fixing errors and transforming code, all to help you solve hard problems faster.",
+      "categories": [
+        "develop"
+      ],
+      "buttonText": "Try It Now",
+      "buttonLink": "https://colab.google.com/"
+    },
+    {
+      "index": 20,
+      "title": "Little Language Lessons",
+      "subtitle": "A collection of bite-sized learning experiments built with Gemini.",
+      "categories": [
+        "learn"
+      ],
+      "buttonText": "Try It Now",
+      "buttonLink": "https://labs.google/lll"
+    },
+    {
+      "index": 21,
+      "title": "AI Mode",
+      "subtitle": "A new Search experiment that uses advanced reasoning & thinking capabilities to answer even your toughest questions.",
+      "categories": [
+        "explore"
+      ],
+      "buttonText": "Learn More",
+      "buttonLink": "https://labs.google.com/search/experiment/22?source=googlelabs"
+    },
+    {
+      "index": 22,
+      "title": "Career Dreamer",
+      "subtitle": "A new experimental tool that uses AI to make it easy to explore career possibilities personalized to your skills & interests.",
+      "categories": [
+        "learn"
+      ],
+      "buttonText": "Try It Now",
+      "buttonLink": "https://grow.google/career-dreamer/home/?utm_source=google&utm_medium=owned&utm_campaign=2025-career-dreamer__geo--Global&utm_content=labs-google-homepage-carousel"
+    },
+    {
+      "index": 23,
+      "title": "Daily Listen",
+      "subtitle": "A short, experimental audio show from Discover, made just for you with AI.",
+      "categories": [
+        "explore"
+      ],
+      "buttonText": "Learn More",
+      "buttonLink": "https://labs.google.com/search/experiment/20?eep=googlelabs"
+    },
+    {
+      "index": 24,
+      "title": "Whisk",
+      "subtitle": "A new experimental tool that lets you use images as prompts to visualize your ideas and tell your story.",
+      "categories": [
+        "create"
+      ],
+      "buttonText": "Try It Now",
+      "buttonLink": "https://labs.google/fx/tools/whisk"
+    },
+    {
+      "index": 25,
+      "title": "NotebookLM",
+      "subtitle": "The ultimate tool for understanding the information that matters most to you.",
+      "categories": [
+        "learn"
+      ],
+      "buttonText": "Try It Now",
+      "buttonLink": "https://labs.google/notebooklm"
+    },
+    {
+      "index": 26,
+      "title": "Project Astra",
+      "subtitle": "A research prototype exploring future capabilities of a universal AI assistant.",
+      "categories": [
+        "explore"
+      ],
+      "buttonText": "Learn More",
+      "buttonLink": "https://deepmind.google/technologies/gemini/project-astra/"
+    },
+    {
+      "index": 27,
+      "title": "VideoFX",
+      "subtitle": "Google Lab's AI video generation tool, powered by Google DeepMind’s latest model: Veo 2",
+      "categories": [
+        "create"
+      ],
+      "buttonText": "Join waitlist",
+      "buttonLink": "https://labs.google/videofx"
+    },
+    {
+      "index": 28,
+      "title": "AI Overviews in Search",
+      "subtitle": "With Generative AI in Search, let Google do the searching for you.",
+      "categories": [
+        "explore"
+      ],
+      "buttonText": "Try It Now",
+      "buttonLink": "https://labs.google.com/search/experiments?source=smp.23q2USLabs.29&is=ag"
+    },
+    {
+      "index": 29,
+      "title": "Learn About",
+      "subtitle": "An easier way to learn new topics at your own pace using conversational AI.",
+      "categories": [
+        "learn"
+      ],
+      "buttonText": "Try It Now",
+      "buttonLink": "https://learning.google.com/experiments/learn-about"
+    },
+    {
+      "index": 30,
+      "title": "ImageFX",
+      "subtitle": "Transform text into images and explore with endless imagination.",
+      "categories": [
+        "create"
+      ],
+      "buttonText": "Try It Now",
+      "buttonLink": "https://labs.google/imagefx"
+    },
+    {
+      "index": 31,
+      "title": "Ask Photos",
+      "subtitle": "A new way to search your photos with help from Gemini.",
+      "categories": [
+        "create"
+      ],
+      "buttonText": "Join waitlist",
+      "buttonLink": "https://www.google.com/photos/about/#ask-photos"
+    },
+    {
+      "index": 32,
+      "title": "TextFX",
+      "subtitle": "Enter a word and generate creative language possibilities. For rappers, writers, wordsmiths.",
+      "categories": [
+        "create"
+      ],
+      "buttonText": "Try It Now",
+      "buttonLink": "https://g.co/labs/textfx"
+    },
+    {
+      "index": 33,
+      "title": "Gen AI in Chrome",
+      "subtitle": "Organize your tabs, create custom themes, get help with writing and more directly in Chrome.",
+      "categories": [
+        "create"
+      ],
+      "buttonText": "Learn More",
+      "buttonLink": "https://blog.google/products/chrome/google-chrome-generative-ai-features-january-2024/"
+    },
+    {
+      "index": 34,
+      "title": "Help Me Script",
+      "subtitle": "Easily turn text into home automation scripts for your Google Home.",
+      "categories": [
+        "develop"
+      ],
+      "buttonText": "Try It Now",
+      "buttonLink": "https://home.google.com/automations/create"
+    },
+    {
+      "index": 35,
+      "title": "Firebase Studio",
+      "subtitle": "Build full-stack AI apps with Firebase",
+      "categories": [
+        "develop"
+      ],
+      "buttonText": "Try It Now",
+      "buttonLink": "https://firebase.studio/"
+    },
+    {
+      "index": 36,
+      "title": "/Code",
+      "subtitle": "Explore our AI Developer experiments.",
+      "categories": [
+        "develop"
+      ],
+      "buttonText": "Try It Now",
+      "buttonLink": "https://labs.google/code"
+    },
+    {
+      "index": 37,
+      "title": "Illuminate",
+      "subtitle": "Turn your academic papers into engaging AI-generated discussions with one click.",
+      "categories": [
+        "learn"
+      ],
+      "buttonText": "Try It Now",
+      "buttonLink": "https://labs.google/illuminate"
+    },
+    {
+      "index": 38,
+      "title": "MusicFX",
+      "subtitle": "MusicFX lets you unleash your inner DJ and craft new beats.",
+      "categories": [
+        "create"
+      ],
+      "buttonText": "Try It Now",
+      "buttonLink": "https://labs.google/musicfx"
+    },
+    {
+      "index": 39,
+      "title": "Conversational AI on YouTube",
+      "subtitle": "A new conversational tool on YouTube that answers questions about the video you’re watching, recommends related content, and more.",
+      "categories": [
+        "explore"
+      ],
+      "buttonText": "Learn More",
+      "buttonLink": "https://www.youtube.com/shorts/WPHtKet27ic?feature=share"
+    },
+    {
+      "index": 40,
+      "title": "Google Vids",
+      "subtitle": "AI-powered video creation for work.",
+      "categories": [
+        "create"
+      ],
+      "buttonText": "Try It Now",
+      "buttonLink": "https://docs.google.com/videos/create?usp=labs"
+    },
+    {
+      "index": 41,
+      "title": "GenType",
+      "subtitle": "Craft, refine, and download one-of-a-kind AI generated alphabets.",
+      "categories": [
+        "play"
+      ],
+      "buttonText": "Try It Now",
+      "buttonLink": "https://labs.google/gentype"
+    },
+    {
+      "index": 42,
+      "title": "National Gallery Mixtape",
+      "subtitle": "Mix a personalized soundtrack inspired by paintings from the National Gallery with the help of Google AI, by Google Arts & Culture.",
+      "categories": [
+        "play"
+      ],
+      "buttonText": "Try It Now",
+      "buttonLink": "https://artsandculture.google.com/experiment/iwHPaSXS-zrryg"
+    },
+    {
+      "index": 43,
+      "title": "Talking Tours",
+      "subtitle": "An AI audio experiment touring cultural landmarks in Street View by Google Arts & Culture.",
+      "categories": [
+        "play"
+      ],
+      "buttonText": "Try It Now",
+      "buttonLink": "https://artsandculture.google.com/experiment/8AGlfzgsYmBeIA"
+    },
+    {
+      "index": 44,
+      "title": "Food Mood",
+      "subtitle": "A playful fusion recipe generator that can provide creative inspiration for your next meal.",
+      "categories": [
+        "play"
+      ],
+      "buttonText": "Try It Now",
+      "buttonLink": "https://artsandculture.google.com/experiment/food-mood/HwHnGalZ3up0EA?hl=en"
+    },
+    {
+      "index": 45,
+      "title": "Say What You See",
+      "subtitle": "Learn the art of prompting and improve your image-reading skills.",
+      "categories": [
+        "play"
+      ],
+      "buttonText": "Try It Now",
+      "buttonLink": "https://artsandculture.google.com/experiment/say-what-you-see/jwG3m7wQShZngw"
+    }
+  ]
+}

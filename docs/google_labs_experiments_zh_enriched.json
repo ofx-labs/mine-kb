@@ -1,0 +1,411 @@
+{
+  "fetchedAt": "2025-12-25T10:44:18.692Z",
+  "pageUrl": "https://labs.google/experiments",
+  "items": [
+    {
+      "index": 1,
+      "title": "CC",
+      "subtitle": "CC is an experimental AI productivity agent in Gmail by Google Labs. Get a personalized email briefing every morning and email CC anytime for help.",
+      "zhIntro": "Gmail 里的实验性 AI 邮件助理：每天提供个性化摘要，也可随时发邮件向它求助。",
+      "firstPublishedDate": "2025-12-16",
+      "firstPublishedSource": "wayback:https://labs.google/cc",
+      "sourceUrl": "https://labs.google/cc"
+    },
+    {
+      "index": 2,
+      "title": "Disco",
+      "subtitle": "Disco is a place to test AI features for the web, the first of which is GenTabs — remix open tabs into totally custom apps with Gemini 3.",
+      "zhIntro": "用于测试网页端 AI 新功能的实验场（例如用 Gemini 把多个标签页“混合”成自定义应用）。",
+      "firstPublishedDate": "2025-12-12",
+      "firstPublishedSource": "wayback:https://labs.google/disco",
+      "sourceUrl": "https://labs.google/disco"
+    },
+    {
+      "index": 3,
+      "title": "Doppl",
+      "subtitle": "Doppl is an experimental app from Google Labs that lets you discover, try on, and shop personalized looks.",
+      "zhIntro": "实验性穿搭/试穿应用：发现并试穿个性化造型，并可进一步购买相关搭配。",
+      "firstPublishedDate": "2025-06-27",
+      "firstPublishedSource": "wayback:https://labs.google/doppl/",
+      "sourceUrl": "https://labs.google/doppl/"
+    },
+    {
+      "index": 4,
+      "title": "Google app for Windows",
+      "subtitle": "Quickly access Google with a keyboard shortcut to search anything on your screen, find your files, use AI Mode, and more.",
+      "zhIntro": "Windows 端的 Google 实验入口：快捷键快速搜索屏幕内容、找文件、使用 AI Mode 等。",
+      "firstPublishedDate": "2025-09-16",
+      "firstPublishedSource": "wayback:https://labs.google.com/search/experiment/40",
+      "sourceUrl": "https://labs.google.com/search/experiment/40"
+    },
+    {
+      "index": 5,
+      "title": "Pomelli",
+      "subtitle": "Pomelli is an experimental, AI powered marketing tool designed to build scalable, on-brand content to help you connect with your audience faster.",
+      "zhIntro": "实验性 AI 营销内容工具：帮助批量生成可扩展、符合品牌调性的内容。",
+      "firstPublishedDate": "2025-10-28",
+      "firstPublishedSource": "wayback:https://labs.google.com/pomelli/about",
+      "sourceUrl": "https://labs.google.com/pomelli/about"
+    },
+    {
+      "index": 6,
+      "title": "Mixboard",
+      "subtitle": "Mixboard is an experimental, AI-powered concepting board designed to help you explore, expand and refine your ideas.",
+      "zhIntro": "实验性 AI 概念板：用于探索、扩展与打磨想法（头脑风暴与概念整理）。",
+      "firstPublishedDate": null,
+      "firstPublishedSource": null,
+      "sourceUrl": "https://labs.google/mixboard"
+    },
+    {
+      "index": 7,
+      "title": "Opal",
+      "subtitle": "Opal helps you build, edit and share AI mini-apps with natural language.",
+      "zhIntro": "用自然语言快速搭建、编辑并分享 AI 小应用（mini-app）。",
+      "firstPublishedDate": "2025-07-25",
+      "firstPublishedSource": "wayback:https://opal.withgoogle.com/landing/",
+      "sourceUrl": "https://opal.withgoogle.com/landing/?source=labs"
+    },
+    {
+      "index": 8,
+      "title": "Learn Your Way",
+      "subtitle": "Learn Your Way transforms content into a dynamic and engaging learning experience tailored for you.",
+      "zhIntro": "把内容转换成更动态、更具互动性、并可个性化的学习体验。",
+      "firstPublishedDate": "2025-09-16",
+      "firstPublishedSource": "wayback:https://learnyourway.withgoogle.com/",
+      "sourceUrl": "https://learnyourway.withgoogle.com/"
+    },
+    {
+      "index": 9,
+      "title": "Music AI Sandbox",
+      "subtitle": "An experimental suite of tools designed to enhance the creative process for musicians, producers, and songwriters.",
+      "zhIntro": "面向音乐人/制作人/词曲作者的实验性 AI 工具套件，用来增强创作流程。",
+      "firstPublishedDate": "2025-04-24",
+      "firstPublishedSource": "wayback:https://docs.google.com/forms/d/e/1FAIpQLSfmU9T4KF-3ks57ACPnXqz4f9CX4guYEJrDhYSft9zAZItn_w/viewform",
+      "sourceUrl": "https://docs.google.com/forms/d/e/1FAIpQLSfmU9T4KF-3ks57ACPnXqz4f9CX4guYEJrDhYSft9zAZItn_w/viewform"
+    },
+    {
+      "index": 10,
+      "title": "Stax",
+      "subtitle": "The complete toolkit for AI evaluation. So you can build breakthrough AI products with confidence.",
+      "zhIntro": "AI 评测工具链：用于评估与验证模型/应用表现，帮助更稳健地构建 AI 产品。",
+      "firstPublishedDate": "2025-08-28",
+      "firstPublishedSource": "wayback:https://stax.withgoogle.com/",
+      "sourceUrl": "https://stax.withgoogle.com/"
+    },
+    {
+      "index": 11,
+      "title": "Moving Archives",
+      "subtitle": "Explore archival photography from the Harley-Davidson Museum collection, brought to life with the help of Veo and Gemini by Google Arts & Culture.",
+      "zhIntro": "Google Arts & Culture 实验：用 Veo/Gemini 等让档案影像“活起来”。",
+      "firstPublishedDate": "2025-07-04",
+      "firstPublishedSource": "wayback:https://artsandculture.google.com/experiment/YwHOYiNQj-3wmg",
+      "sourceUrl": "https://artsandculture.google.com/experiment/YwHOYiNQj-3wmg"
+    },
+    {
+      "index": 12,
+      "title": "Portraits",
+      "subtitle": "Expert knowledge, delivered by AI Coaches. Starting with a personalized AI-powered coaching experience built alongside Radical Candor author Kim Scott and storytelling expert Matt Dicks.",
+      "zhIntro": "“AI 教练”式知识陪练：把专家知识做成个性化 AI 互动体验（从特定专家合作开始）。",
+      "firstPublishedDate": "2025-06-06",
+      "firstPublishedSource": "wayback:https://labs.google/portraits",
+      "sourceUrl": "https://labs.google/portraits/"
+    },
+    {
+      "index": 13,
+      "title": "Flow",
+      "subtitle": "A new AI filmmaking tool that lets you seamlessly create cinematic clips, scenes and stories with consistency using Google’s most advanced AI models, including Veo 3.",
+      "zhIntro": "AI 影视创作工具：用 Veo 等模型生成并保持一致性的镜头/场景/故事。",
+      "firstPublishedDate": "2025-05-20",
+      "firstPublishedSource": "wayback:https://labs.google/flow/about/",
+      "sourceUrl": "https://labs.google/flow/about"
+    },
+    {
+      "index": 14,
+      "title": "Project Mariner",
+      "subtitle": "Project Mariner is a research prototype exploring the future of human-agent interaction, starting with browsers.",
+      "zhIntro": "研究原型：探索人类与 AI 代理的交互未来（从浏览器使用场景切入）。",
+      "firstPublishedDate": "2025-05-23",
+      "firstPublishedSource": "wayback:https://labs.google.com/mariner/",
+      "sourceUrl": "https://labs.google.com/mariner/"
+    },
+    {
+      "index": 15,
+      "title": "SynthID Detector",
+      "subtitle": "Upload an image, audio file, or video to detect if it has been created by Google AI.",
+      "zhIntro": "上传图片/音频/视频，检测是否由 Google AI 生成（基于 SynthID 相关能力）。",
+      "firstPublishedDate": null,
+      "firstPublishedSource": null,
+      "sourceUrl": "https://deepmind.google.com/frontiers/synthid"
+    },
+    {
+      "index": 16,
+      "title": "Stitch",
+      "subtitle": "Turn simple prompts or images into intricate desktop/mobile UI designs and frontend code, then refine via AI-chat and export to Figma.",
+      "zhIntro": "把文本或图片提示变成 UI 设计与前端代码，并可对话式迭代，支持导出到 Figma。",
+      "firstPublishedDate": "2025-05-20",
+      "firstPublishedSource": "wayback:https://stitch.withgoogle.com/",
+      "sourceUrl": "https://stitch.withgoogle.com/"
+    },
+    {
+      "index": 17,
+      "title": "Jules",
+      "subtitle": "An asynchronous AI coding agent that automates tasks within GitHub workflows like bug fixes, writing tests, and adding features. ",
+      "zhIntro": "异步 AI 编程助理：在 GitHub 工作流中自动处理修 Bug、写测试、加功能等任务。",
+      "firstPublishedDate": "2025-05-19",
+      "firstPublishedSource": "wayback:https://jules.google/",
+      "sourceUrl": "https://jules.google/"
+    },
+    {
+      "index": 18,
+      "title": "Sparkify ",
+      "subtitle": "Explore short videos created with the latest Google AI innovations including Gemini and Veo.",
+      "zhIntro": "浏览由 Gemini/Veo 等生成的短视频内容与示例，探索生成式创作能力。",
+      "firstPublishedDate": "2025-05-23",
+      "firstPublishedSource": "wayback:http://sparkify.withgoogle.com/",
+      "sourceUrl": "http://sparkify.withgoogle.com/"
+    },
+    {
+      "index": 19,
+      "title": "AI-first Colab",
+      "subtitle": "Colab Reimagined: Now with a new, fully agentic experience to take actions in your notebook, like fixing errors and transforming code, all to help you solve hard problems faster.",
+      "zhIntro": "AI 优先的 Colab 体验：可在笔记本中协助修错、改写与转换代码，加速解决问题。",
+      "firstPublishedDate": null,
+      "firstPublishedSource": null,
+      "sourceUrl": "https://colab.google.com/"
+    },
+    {
+      "index": 20,
+      "title": "Little Language Lessons",
+      "subtitle": "A collection of bite-sized learning experiments built with Gemini.",
+      "zhIntro": "基于 Gemini 的“微课式”语言学习小实验集合。",
+      "firstPublishedDate": null,
+      "firstPublishedSource": null,
+      "sourceUrl": "https://labs.google/lll"
+    },
+    {
+      "index": 21,
+      "title": "AI Mode",
+      "subtitle": "A new Search experiment that uses advanced reasoning & thinking capabilities to answer even your toughest questions.",
+      "zhIntro": "搜索领域的新实验：用更强推理/思考能力来回答更难的问题。",
+      "firstPublishedDate": "2025-03-09",
+      "firstPublishedSource": "wayback:https://labs.google.com/search/experiment/22?source=googlelabs",
+      "sourceUrl": "https://labs.google.com/search/experiment/22?source=googlelabs"
+    },
+    {
+      "index": 22,
+      "title": "Career Dreamer",
+      "subtitle": "A new experimental tool that uses AI to make it easy to explore career possibilities personalized to your skills & interests.",
+      "zhIntro": "实验性职业探索工具：用 AI 基于技能与兴趣帮你探索潜在职业方向。",
+      "firstPublishedDate": "2025-02-19",
+      "firstPublishedSource": "wayback:https://grow.google/career-dreamer/home/",
+      "sourceUrl": "https://grow.google/career-dreamer/home/?utm_source=google&utm_medium=owned&utm_campaign=2025-career-dreamer__geo--Global&utm_content=labs-google-homepage-carousel"
+    },
+    {
+      "index": 23,
+      "title": "Daily Listen",
+      "subtitle": "A short, experimental audio show from Discover, made just for you with AI.",
+      "zhIntro": "Discover 的实验性短音频节目：用 AI 为你生成“每日收听”。",
+      "firstPublishedDate": "2025-01-10",
+      "firstPublishedSource": "wayback:https://labs.google.com/search/experiment/20?eep=googlelabs",
+      "sourceUrl": "https://labs.google.com/search/experiment/20?eep=googlelabs"
+    },
+    {
+      "index": 24,
+      "title": "Whisk",
+      "subtitle": "A new experimental tool that lets you use images as prompts to visualize your ideas and tell your story.",
+      "zhIntro": "实验性创作工具：用“图片作为提示”来生成/可视化想法与故事。",
+      "firstPublishedDate": "2024-12-16",
+      "firstPublishedSource": "wayback:https://labs.google/fx/tools/whisk",
+      "sourceUrl": "https://labs.google/fx/tools/whisk"
+    },
+    {
+      "index": 25,
+      "title": "NotebookLM",
+      "subtitle": "The ultimate tool for understanding the information that matters most to you.",
+      "zhIntro": "面向阅读与理解的工具：帮助你消化并掌握对你重要的信息。",
+      "firstPublishedDate": "2024-12-11",
+      "firstPublishedSource": "wayback:https://labs.google/notebooklm",
+      "sourceUrl": "https://labs.google/notebooklm"
+    },
+    {
+      "index": 26,
+      "title": "Project Astra",
+      "subtitle": "A research prototype exploring future capabilities of a universal AI assistant.",
+      "zhIntro": "研究原型：探索“通用 AI 助手”的未来能力与交互方式。",
+      "firstPublishedDate": "2024-05-16",
+      "firstPublishedSource": "wayback:https://deepmind.google/technologies/gemini/project-astra/",
+      "sourceUrl": "https://deepmind.google/technologies/gemini/project-astra/"
+    },
+    {
+      "index": 27,
+      "title": "VideoFX",
+      "subtitle": "Google Lab's AI video generation tool, powered by Google DeepMind’s latest model: Veo 2",
+      "zhIntro": "Google Labs 的 AI 视频生成工具（基于 DeepMind 的 Veo 系列模型）。",
+      "firstPublishedDate": "2024-12-05",
+      "firstPublishedSource": "wayback:https://labs.google/videofx",
+      "sourceUrl": "https://labs.google/videofx"
+    },
+    {
+      "index": 28,
+      "title": "AI Overviews in Search",
+      "subtitle": "With Generative AI in Search, let Google do the searching for you.",
+      "zhIntro": "在搜索中引入生成式 AI：让 Google 帮你完成检索与摘要整合。",
+      "firstPublishedDate": null,
+      "firstPublishedSource": null,
+      "sourceUrl": "https://labs.google.com/search/experiments?source=smp.23q2USLabs.29&is=ag"
+    },
+    {
+      "index": 29,
+      "title": "Learn About",
+      "subtitle": "An easier way to learn new topics at your own pace using conversational AI.",
+      "zhIntro": "对话式学习工具：用 AI 按自己的节奏更轻松地学习新主题。",
+      "firstPublishedDate": null,
+      "firstPublishedSource": null,
+      "sourceUrl": "https://learning.google.com/experiments/learn-about"
+    },
+    {
+      "index": 30,
+      "title": "ImageFX",
+      "subtitle": "Transform text into images and explore with endless imagination.",
+      "zhIntro": "文本生成图片：把文字转成图像并进行探索式创作。",
+      "firstPublishedDate": "2024-12-08",
+      "firstPublishedSource": "wayback:https://labs.google/imagefx",
+      "sourceUrl": "https://labs.google/imagefx"
+    },
+    {
+      "index": 31,
+      "title": "Ask Photos",
+      "subtitle": "A new way to search your photos with help from Gemini.",
+      "zhIntro": "用 Gemini 帮你“问照片”：通过自然语言更智能地搜索与理解相册内容。",
+      "firstPublishedDate": "2014-06-29",
+      "firstPublishedSource": "wayback:https://www.google.com/photos/about/#ask-photos",
+      "sourceUrl": "https://www.google.com/photos/about/#ask-photos"
+    },
+    {
+      "index": 32,
+      "title": "TextFX",
+      "subtitle": "Enter a word and generate creative language possibilities. For rappers, writers, wordsmiths.",
+      "zhIntro": "输入一个词生成多种创意语言表达，面向说唱/写作等文字创作者。",
+      "firstPublishedDate": null,
+      "firstPublishedSource": null,
+      "sourceUrl": "https://g.co/labs/textfx"
+    },
+    {
+      "index": 33,
+      "title": "Gen AI in Chrome",
+      "subtitle": "Organize your tabs, create custom themes, get help with writing and more directly in Chrome.",
+      "zhIntro": "Chrome 的生成式 AI 功能集合：整理标签页、生成主题、辅助写作等。",
+      "firstPublishedDate": "2024-01-23",
+      "firstPublishedSource": "page:https://blog.google/products/chrome/google-chrome-generative-ai-features-january-2024/",
+      "sourceUrl": "https://blog.google/products/chrome/google-chrome-generative-ai-features-january-2024/"
+    },
+    {
+      "index": 34,
+      "title": "Help Me Script",
+      "subtitle": "Easily turn text into home automation scripts for your Google Home.",
+      "zhIntro": "把文本需求转换成 Google Home 的家庭自动化脚本。",
+      "firstPublishedDate": null,
+      "firstPublishedSource": null,
+      "sourceUrl": "https://home.google.com/automations/create"
+    },
+    {
+      "index": 35,
+      "title": "Firebase Studio",
+      "subtitle": "Build full-stack AI apps with Firebase",
+      "zhIntro": "用 Firebase 构建全栈 AI 应用的开发环境/工作台。",
+      "firstPublishedDate": "2018-08-11",
+      "firstPublishedSource": "wayback:https://firebase.studio/",
+      "sourceUrl": "https://firebase.studio/"
+    },
+    {
+      "index": 36,
+      "title": "/Code",
+      "subtitle": "Explore our AI Developer experiments.",
+      "zhIntro": "面向开发者的 AI 实验集合（开发与原型类项目入口）。",
+      "firstPublishedDate": "2024-12-12",
+      "firstPublishedSource": "wayback:https://labs.google/code/",
+      "sourceUrl": "https://labs.google/code"
+    },
+    {
+      "index": 37,
+      "title": "Illuminate",
+      "subtitle": "Turn your academic papers into engaging AI-generated discussions with one click.",
+      "zhIntro": "把学术论文一键转换成 AI 生成的“对话式讨论”，提升阅读理解体验。",
+      "firstPublishedDate": "2024-12-20",
+      "firstPublishedSource": "wayback:https://labs.google/illuminate/",
+      "sourceUrl": "https://labs.google/illuminate"
+    },
+    {
+      "index": 38,
+      "title": "MusicFX",
+      "subtitle": "MusicFX lets you unleash your inner DJ and craft new beats.",
+      "zhIntro": "音乐生成/混音类工具：用于生成节拍与音乐片段（含 DJ/混音玩法）。",
+      "firstPublishedDate": "2024-12-20",
+      "firstPublishedSource": "wayback:https://labs.google/musicfx",
+      "sourceUrl": "https://labs.google/musicfx"
+    },
+    {
+      "index": 39,
+      "title": "Conversational AI on YouTube",
+      "subtitle": "A new conversational tool on YouTube that answers questions about the video you’re watching, recommends related content, and more.",
+      "zhIntro": "YouTube 的对话式 AI 功能：回答你正在看的视频相关问题并推荐内容等。",
+      "firstPublishedDate": "2024-11-24",
+      "firstPublishedSource": "wayback:https://www.youtube.com/shorts/WPHtKet27ic?feature=share",
+      "sourceUrl": "https://www.youtube.com/shorts/WPHtKet27ic?feature=share"
+    },
+    {
+      "index": 40,
+      "title": "Google Vids",
+      "subtitle": "AI-powered video creation for work.",
+      "zhIntro": "面向工作场景的 AI 视频创作工具。",
+      "firstPublishedDate": null,
+      "firstPublishedSource": null,
+      "sourceUrl": "https://docs.google.com/videos/create?usp=labs"
+    },
+    {
+      "index": 41,
+      "title": "GenType",
+      "subtitle": "Craft, refine, and download one-of-a-kind AI generated alphabets.",
+      "zhIntro": "生成式字体/字母表工具：生成、微调并下载独特的 AI 字母造型。",
+      "firstPublishedDate": "2024-06-12",
+      "firstPublishedSource": "wayback:https://labs.google/gentype",
+      "sourceUrl": "https://labs.google/gentype"
+    },
+    {
+      "index": 42,
+      "title": "National Gallery Mixtape",
+      "subtitle": "Mix a personalized soundtrack inspired by paintings from the National Gallery with the help of Google AI, by Google Arts & Culture.",
+      "zhIntro": "Google Arts & Culture 实验：受名画启发生成个性化配乐/混音。",
+      "firstPublishedDate": "2024-11-13",
+      "firstPublishedSource": "wayback:https://artsandculture.google.com/experiment/iwHPaSXS-zrryg",
+      "sourceUrl": "https://artsandculture.google.com/experiment/iwHPaSXS-zrryg"
+    },
+    {
+      "index": 43,
+      "title": "Talking Tours",
+      "subtitle": "An AI audio experiment touring cultural landmarks in Street View by Google Arts & Culture.",
+      "zhIntro": "Google Arts & Culture 实验：在街景中用 AI 音频“导览”文化地标。",
+      "firstPublishedDate": "2024-11-01",
+      "firstPublishedSource": "wayback:https://artsandculture.google.com/experiment/8AGlfzgsYmBeIA",
+      "sourceUrl": "https://artsandculture.google.com/experiment/8AGlfzgsYmBeIA"
+    },
+    {
+      "index": 44,
+      "title": "Food Mood",
+      "subtitle": "A playful fusion recipe generator that can provide creative inspiration for your next meal.",
+      "zhIntro": "Google Arts & Culture 实验：根据“情绪/灵感”生成创意融合菜谱。",
+      "firstPublishedDate": "2024-03-27",
+      "firstPublishedSource": "wayback:https://artsandculture.google.com/experiment/food-mood/HwHnGalZ3up0EA?hl=en",
+      "sourceUrl": "https://artsandculture.google.com/experiment/food-mood/HwHnGalZ3up0EA?hl=en"
+    },
+    {
+      "index": 45,
+      "title": "Say What You See",
+      "subtitle": "Learn the art of prompting and improve your image-reading skills.",
+      "zhIntro": "Google Arts & Culture 实验：训练提示词能力与图像理解/解读能力。",
+      "firstPublishedDate": "2023-11-22",
+      "firstPublishedSource": "wayback:https://artsandculture.google.com/experiment/say-what-you-see/jwG3m7wQShZngw",
+      "sourceUrl": "https://artsandculture.google.com/experiment/say-what-you-see/jwG3m7wQShZngw"
+    }
+  ]
+}
